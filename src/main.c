@@ -3,7 +3,7 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include <stdio.h>
-#include "../matrix/matrix.h"
+#include "matrix/matrix.h"
 
 #define MAT_SIZE 512
 #define BEST_OF_N 8
