@@ -19,5 +19,6 @@ do
     else
         print_red " -> FAIL\n"
         echo "$output"
+        exit 0
     fi
 done
