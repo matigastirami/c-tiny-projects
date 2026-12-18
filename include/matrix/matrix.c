@@ -47,11 +47,11 @@ int mat_multiply(Mat res, Mat a, Mat b) { // pass by value instead of ref as Mat
 
     memset(res.data, 0, res.rows * res.cols * sizeof(*res.data));
 
-    for (uint32_t i = 0; i < a.cols; i++) {
+    for (uint32_t i = 0; i < a.rows; i++) {
         // Flipping k and j loops is very good for memory jumps and caching and in the case of this computer
         // the program got ~3.2x faster than having j then k loop
         for (uint32_t k = 0; k < a.cols; k++) {
-            for (uint32_t j = 0; j < b.rows; j++) {
+            for (uint32_t j = 0; j < b.cols; j++) {
                 res.data[i * res.cols + j] += a.data[i * a.cols + k] * b.data[k * b.cols + j];
             }
         }

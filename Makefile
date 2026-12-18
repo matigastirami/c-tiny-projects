@@ -55,6 +55,7 @@ hot-run:
 	@find $(SRC) -type f | entr -c make run
 
 hot-test:
+	@clear
 	@find $(SRC) $(TEST) -type f | entr -c make test
 
 clean:
